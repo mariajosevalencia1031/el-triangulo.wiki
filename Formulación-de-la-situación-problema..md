@@ -1,1 +1,2 @@
-Definri el problema
+Los triángulos
+Estructuras triangulares 
