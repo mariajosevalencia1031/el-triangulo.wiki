@@ -1,0 +1,1 @@
+resultados obtenidos del triangulo 
