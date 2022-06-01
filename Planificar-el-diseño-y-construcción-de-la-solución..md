@@ -1,0 +1,1 @@
+diseño de loa estructura triangular 
