@@ -1,6 +1,6 @@
 Welcome to the aircar- wiki!
 ## Integrantes:
-María José Valencia Lozano 
-Juana Valentina Gil Marín 
-Daniela Sánchez Murillo
-Harrison López Zuluaga 
+1. María José Valencia Lozano 
+1. Juana Valentina Gil Marín 
+1. Daniela Sánchez Murillo
+1. Harrison López Zuluaga 
