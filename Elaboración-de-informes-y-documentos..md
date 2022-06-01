@@ -1,0 +1,1 @@
+elaborar documentos del triangulo 
