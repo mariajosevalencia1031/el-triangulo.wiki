@@ -1,0 +1,1 @@
+evaluación de una solución adecuada
